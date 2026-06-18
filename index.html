@@ -1,0 +1,52 @@
+    <!DOCTYPE html>
+    <html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Calculadora</title>
+    </head>
+    <body>
+        <section class="calculadora">
+            <div class="visor">
+                <p id="resposta">Desligado</p>
+            </div>
+            <div class="ligaDesliga">
+                <button id="ligaDesliga">Ligar</button>
+                <button id="limparConta">Limpar</button>
+                <button id="limparTudo">Limpar histórico</button>
+            </div>
+            <div class="botoes">
+                <div class="numeros">
+                    <div class="n1">
+                        <button id="nu1" onclick="addNumero(1)">1</button>
+                        <button id="nu2" onclick="addNumero(2)">2</button>
+                        <button id="nu3" onclick="addNumero(3)">3</button>
+                    </div>
+                    <div class="n2">
+                        <button id="nu4" onclick="addNumero(4)">4</button>
+                        <button id="nu5" onclick="addNumero(5)">5</button>
+                        <button id="nu6" onclick="addNumero(6)">6</button>
+                    </div>
+                    <div class="n3">
+                        <button id="nu7" onclick="addNumero(7)">7</button>
+                        <button id="nu8" onclick="addNumero(8)">8</button>
+                        <button id="nu9" onclick="addNumero(9)">9</button>
+                    </div>
+                    <div class="baixo">
+                        <button id="nu0" onclick="addNumero(0)">0</button>
+                        <button id="historico">Histórico</button>
+                        <button id="dividir" onclick="fazOperacoes('/')">/</button>
+                    </div>
+                </div>
+                <div class="contas">
+                    <button id="somar" onclick="fazOperacoes('+')">+</button>
+                    <button id="subtrair" onclick="fazOperacoes('-')">-</button>
+                    <button id="multiplicar" onclick="fazOperacoes('*')">X</button>
+                    <button id="igual">=</button>
+                </div>
+            </div>
+        </section>
+        <script src="Index.js"></script>
+    </body>
+    </html>
